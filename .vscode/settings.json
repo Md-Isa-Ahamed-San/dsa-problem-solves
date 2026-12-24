@@ -6,5 +6,11 @@
   },
   "editor.foldingImportsByDefault": true,
   "files.autoSave": "afterDelay",
-  "files.autoSaveDelay": 500
+  "files.autoSaveDelay": 500,
+  "python.analysis.indexing": false,
+  "python.analysis.autoSearchPaths": false,
+  "python.analysis.exclude": ["**"],
+  "python.analysis.include": ["basic_algorithm"],
+  "python.analysis.diagnosticMode": "openFilesOnly",
+  "python.terminal.activateEnvironment": false
 }
